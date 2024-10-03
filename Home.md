@@ -6,7 +6,7 @@ Please note that the purpose of the wiki is to lay out the rules and flow that T
 
 # Basic Git Rules
 
-1) All branch names must use 1 of four different types of character: a number, a letter, a '#', or a '-'. Absolutely no emojis in branch names. I can't believe I have to clarify this, Everett.
+1) All branch names must use one of five different types of character: a number, a letter, a '#', a '/', or a '-'. Absolutely no emojis in branch names. I can't believe I have to clarify this, Everett.
 
 2) All commit messages should be brief, but at least somewhat descriptive. Please follow instructions in [this](https://www.freecodecamp.org/news/writing-good-commit-messages-a-practical-guide/) link.
 
