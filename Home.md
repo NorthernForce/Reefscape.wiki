@@ -29,7 +29,7 @@ Please note that the purpose of the wiki is to lay out the rules and flow that T
 
 # Coding Conventions
 
-1) All curly braces will be on their own lines. This increased the clarity of the code. I also like it better.
+1) All curly braces will be on their own lines. This increases the clarity of the code. I also like it better.
 
 2) All lines will be 120 characters at maximum. I don't like scrolling side to side.
 
