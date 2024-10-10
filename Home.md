@@ -14,6 +14,8 @@ Please note that the purpose of the wiki is to lay out the rules and flow that T
 
 4) One branch, one feature. Do not put multiple features in one branch except in very rare cases when granted permission.
 
+5) Branch names should be descriptive: "{issue number}-a-brief-feature-name"
+
 # Pull Requests, and General Repository Management
 
 1) There will be a main branch. All code will always work on the main branch.
