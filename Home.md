@@ -23,7 +23,8 @@ Please note that the purpose of the wiki is to lay out the rules and flow that T
 2) Only I, Connor Lund, will be able to approve pull requests into the main branch.
 
 3) That said, you are not inhibited from reviewing pull requests. In fact, I would encourage you to do so as it familiarizes oneself with the code in the repository.
-4) There will be devel branches. This branch will allow programmers to merge multiple features into a single branch to test for compatibility issues, etc. NOTE: this is not safe code, nor is it production ready.
+
+4) There will be a devel branch. This branch will allow programmers to merge multiple features into a single branch to test for compatibility issues, etc. NOTE: this is not safe code, nor is it production ready. It is however, the step towards production-level code.
 
 5) All branches merged into main MUST pass all status checks. This includes build AND formatting checks.
 
